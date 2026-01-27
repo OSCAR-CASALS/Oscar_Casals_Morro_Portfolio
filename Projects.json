@@ -138,5 +138,15 @@
         "last_update": "2025-02-18",
         "url": "https://github.com/OSCAR-CASALS/Amazon-impact-retireval.git",
         "Description": "Pipeline to gauge how offers fitting a description were seen in 2023."
+    },
+    {
+        "title": "LinguaLoupe",
+        "version": "0.2",
+        "field": "Data Science",
+        "topic": "Sentiment and Topic classification",
+        "release_date": "2025-09-21",
+        "last_update": "2026-01-25",
+        "url": "https://github.com/OSCAR-CASALS/LinguaLoupe",
+        "Description": "Data pipeline for sentiment analysis and topic modelling."
     }
 ]
