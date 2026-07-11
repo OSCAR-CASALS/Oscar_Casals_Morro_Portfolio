@@ -148,5 +148,15 @@
         "last_update": "2026-01-25",
         "url": "https://github.com/OSCAR-CASALS/LinguaLoupe",
         "Description": "Data pipeline for sentiment analysis and topic modelling."
+    },
+    {
+        "title": "Multicamera viewpoint selection (tfm)",
+        "version": "1.0",
+        "field": "Data Science",
+        "topic": "Deep learning",
+        "release_date": "2026-06-05",
+        "last_update": "2026-06-05",
+        "url": "https://github.com/OSCAR-CASALS/Edicio-de-video-multicamera-amb-self-attention-i-embeddings-temporals-i-de-camera",
+        "Description": "Deep learning model for multicamera view selection."
     }
 ]
