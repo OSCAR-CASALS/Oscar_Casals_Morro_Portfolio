@@ -141,7 +141,7 @@
     },
     {
         "title": "LinguaLoupe",
-        "version": "0.2",
+        "version": "0.5.2",
         "field": "Data Science",
         "topic": "Sentiment and Topic classification",
         "release_date": "2025-09-21",
@@ -158,5 +158,16 @@
         "last_update": "2026-06-05",
         "url": "https://github.com/OSCAR-CASALS/Edicio-de-video-multicamera-amb-self-attention-i-embeddings-temporals-i-de-camera",
         "Description": "Deep learning model for multicamera view selection."
+    },
+    {
+        "title": "Exploratory analysis of 2024 chatgpt reviews with LinguaLoupe",
+        "version": "1.0",
+        "field": "Data Science",
+        "topic": "Data Analysis",
+        "release_date": "2026-11-10",
+        "last_update": "2026-11-10",
+        "url": "https://github.com/OSCAR-CASALS/Exploratory-analysis-of-2024-chatgpt-reviews-with-LinguaLoupe",
+        "Description": "An exploratory analysis of user reviews from 2024 using LinguaLoupe."
     }
+    
 ]
