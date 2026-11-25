@@ -147,7 +147,7 @@
         "release_date": "2025-09-21",
         "last_update": "2026-11-23",
         "url": "https://github.com/OSCAR-CASALS/LinguaLoupe",
-        "Description": "Exploratory Analysis Tool to discover what a collection of texts is about and how its authors feel about it."
+        "Description": "Exploratory Analysis Tool to discover what a collection of texts is about."
     },
     {
         "title": "Multicamera viewpoint selection (tfm)",
