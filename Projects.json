@@ -141,13 +141,13 @@
     },
     {
         "title": "LinguaLoupe",
-        "version": "0.5.2",
+        "version": "0.5.4",
         "field": "Data Science",
         "topic": "Sentiment and Topic classification",
         "release_date": "2025-09-21",
-        "last_update": "2026-01-25",
+        "last_update": "2026-11-23",
         "url": "https://github.com/OSCAR-CASALS/LinguaLoupe",
-        "Description": "Data pipeline for sentiment analysis and topic modelling."
+        "Description": "Exploratory Analysis Tool to discover what a collection of texts is about and how its authors feel about it."
     },
     {
         "title": "Multicamera viewpoint selection (tfm)",
