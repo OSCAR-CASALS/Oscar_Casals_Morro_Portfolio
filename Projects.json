@@ -60,16 +60,6 @@
         "Description": "Web app that displays a random quotes."   
     },
     {
-        "title": "3_Bullets",
-        "version": "1.0",
-        "field": "Web Developement",
-        "topic": "Kaboom.js",
-        "release_date": "2024-05-05",
-        "last_update": "2043-05-05",
-        "url": "https://oscar-casals.github.io/3_Bullets/",
-        "Description": "Simple shoot'em up to test Kaboom.js."  
-    },
-    {
         "title": "Heart Failure",
         "version": "1.0",
         "field": "Bioinformatics",
@@ -141,11 +131,11 @@
     },
     {
         "title": "LinguaLoupe",
-        "version": "0.5.4",
+        "version": "0.6.0",
         "field": "Data Science",
         "topic": "Sentiment and Topic classification",
         "release_date": "2025-09-21",
-        "last_update": "2026-11-23",
+        "last_update": "2026-12-12",
         "url": "https://github.com/OSCAR-CASALS/LinguaLoupe",
         "Description": "Exploratory Analysis Tool to discover what a collection of texts is about."
     },
